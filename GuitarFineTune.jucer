@@ -132,9 +132,9 @@
                   extraLinkerFlags="-Wl,-weak_reference_mismatches,weak">
       <CONFIGURATIONS>
         <CONFIGURATION name="Debug" isDebug="1" targetName="GuitarFineTune" cppLanguageStandard="c++14"
-                       iosCompatibility="12.0" iosDeploymentTarget="12.0"/>
+                       iosCompatibility="15.0" iosDeploymentTarget="15.0"/>
         <CONFIGURATION name="Release" isDebug="0" targetName="GuitarFineTune" cppLanguageStandard="c++14"
-                       iosCompatibility="12.0" linkTimeOptimisation="1" iosDeploymentTarget="12.0"
+                       iosCompatibility="15.0" linkTimeOptimisation="1" iosDeploymentTarget="15.0"
                        codeSigningIdentity="Eigil Krogh"/>
       </CONFIGURATIONS>
       <MODULEPATHS>
